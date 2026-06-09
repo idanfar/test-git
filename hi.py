@@ -1,5 +1,7 @@
 def greeting(name):
-    print("hello",name)
-
+    if name == "idan":
+        print("wow idan")
+    else:
+        print("hello",name)
 
 greeting("idan")
