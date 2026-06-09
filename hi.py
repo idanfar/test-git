@@ -4,4 +4,4 @@ def greeting(name):
     else:
         print("hello",name)
 
-greeting("idan")
+greeting("nir")
